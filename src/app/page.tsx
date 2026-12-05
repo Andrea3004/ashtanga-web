@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BrandFilm } from "@/components/BrandFilm";
 import { CTAButton } from "@/components/CTAButton";
 import { PracticeCard } from "@/components/PracticeCard";
 import { GeneralScheduleSection, MysoreScheduleSection, ScheduleNotes } from "@/components/ScheduleSections";
@@ -84,17 +85,17 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="grid border-y border-line bg-line sm:grid-cols-3">
-        {[
-          ["05:30", "평일 오픈"],
-          ["20:40", "평일 마지막 수련"],
-          ["10:00", "토요일 오전 수업"]
-        ].map(([value, label]) => (
-          <div key={value} className="min-h-32 bg-soft px-5 py-7 sm:px-8 lg:px-20">
-            <strong className="block text-3xl font-black leading-none text-gold">{value}</strong>
-            <span className="mt-3 block font-bold text-muted">{label}</span>
+      <section aria-labelledby="brand-film-title" className="bg-soft px-5 py-8 sm:px-8 sm:py-12 lg:px-20">
+        <div className="mx-auto grid max-w-4xl items-center gap-y-5 md:grid-cols-[300px_1fr] md:gap-x-12 lg:gap-x-20">
+          <div className="text-center md:col-start-2 md:row-start-1 md:self-end md:text-left">
+            <p className="text-xs font-black uppercase text-gold">ASHTANGA YOGA STUDIO · BRAND FILM</p>
+            <h2 id="brand-film-title" className="mt-3 text-2xl font-semibold leading-tight tracking-[-0.02em] text-text lg:text-3xl">전통을 지키고, 지혜를 나누다.</h2>
           </div>
-        ))}
+          <div className="mx-auto w-full md:col-start-1 md:row-span-2 md:row-start-1 md:max-w-[300px]">
+            <BrandFilm />
+          </div>
+          <p className="text-center text-sm font-medium text-gold md:col-start-2 md:row-start-2 md:self-start md:text-left lg:text-base">20년의 전통 · 24년의 수련 · 평생의 여정</p>
+        </div>
       </section>
 
       <Section eyebrow="Practice" title="같은 순서 안에서 오늘의 몸을 관찰합니다">
