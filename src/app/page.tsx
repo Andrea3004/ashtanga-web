@@ -87,14 +87,31 @@ export default async function HomePage() {
 
       <section aria-labelledby="brand-film-title" className="bg-soft px-5 py-8 sm:px-8 sm:py-12 lg:px-20">
         <div className="mx-auto grid max-w-4xl items-center gap-y-5 md:grid-cols-[300px_1fr] md:gap-x-12 lg:gap-x-20">
-          <div className="text-center md:col-start-2 md:row-start-1 md:self-end md:text-left">
+          <div className="text-center md:col-start-2 md:row-start-1 md:self-end md:text-left lg:hidden">
             <p className="text-xs font-black uppercase text-gold">ASHTANGA YOGA STUDIO · BRAND FILM</p>
             <h2 id="brand-film-title" className="mt-3 text-2xl font-semibold leading-tight tracking-[-0.02em] text-text lg:text-3xl">전통을 지키고, 지혜를 나누다.</h2>
           </div>
           <div className="mx-auto w-full md:col-start-1 md:row-span-2 md:row-start-1 md:max-w-[300px]">
             <BrandFilm />
           </div>
-          <p className="text-center text-sm font-medium text-gold md:col-start-2 md:row-start-2 md:self-start md:text-left lg:text-base">20년의 전통 · 24년의 수련 · 평생의 여정</p>
+          <p className="text-center text-sm font-medium text-gold md:col-start-2 md:row-start-2 md:self-start md:text-left lg:hidden">20년의 전통 · 24년의 수련 · 평생의 여정</p>
+          <div className="hidden text-left lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:block">
+            <p className="text-[13px] font-medium uppercase tracking-[0.18em] text-gold">OUR PHILOSOPHY · BRAND FILM</p>
+            <h2 className="mt-5 text-[42px] font-bold leading-[1.2] tracking-[-0.02em] text-gold">
+              전통을 지키고,<br />지혜를 나누다.
+            </h2>
+            <p className="mt-3 text-[15px] leading-6 text-muted">Preserving Tradition, Sharing Wisdom.</p>
+            <hr className="my-6 border-0 border-t border-gold/40" />
+            <p className="space-y-2 text-[30px] font-bold leading-[1.3] text-gold">
+              <span className="block">20년의 전통</span>
+              <span className="block">24년의 수련</span>
+              <span className="block">평생의 여정</span>
+            </p>
+            <p className="mt-5 text-[15px] leading-6 text-muted">
+              전통의 계승에서 깊이 있는 교육까지.<br />
+              우리가 추구하는 수련의 가치를 만나보세요.
+            </p>
+          </div>
         </div>
       </section>
 
